@@ -1,0 +1,421 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.awal{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-around;
+}
+.kanan{
+    width: 30%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+}
+.kiri{
+    width: 50%;
+    height: 10vh;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: end;
+}
+.kanan img{
+    width: 20%;
+    height: 4vh;
+    padding-right: 5px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+    font-weight: bold;
+}
+.kiri button{
+    width: 20%;
+    height: 5vh;
+    background-color: rgb(255, 92, 92);
+    color: white;
+}
+.selanjutnya{
+    width: 100%;
+    height: 87vh;
+    display: flex;
+    justify-content: center;
+}
+.bks{
+    width: 97%;
+    height: 87vh;
+    background-color: rgb(225, 225, 225);
+    display: flex;
+    justify-content: center;
+}
+.kiri1{
+    width: 47%;
+    height: 45vh;
+}
+.kanan1{
+    width: 45%;
+    height: 87vh;
+    display: flex;
+    align-items: end;
+}
+.bks1{
+    width: 70%;
+    height: 87vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.atas{
+    width: 100%;
+    height: 5vh;
+    color: red;
+}
+.tengah{
+    width: 90%;
+    height: 20vh;
+    font-size: 55px;
+}
+.t{
+    width: 100%;
+    height: 10vh;
+}
+.bawah button{
+    width: 40%;
+    height: 5vh;
+    background-color: rgb(255, 92, 92);
+}
+.bksk{
+    width: 100%;
+    height: 75vh;
+}
+.another1{
+    width: 100%;
+    height: 462vh;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+.ano{
+    width: 68%;
+    height: 4 00vh;
+}
+.bkss{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: space-between;
+}
+.kkiri{
+    width: 40%;
+    height: 50vh;
+}
+.kkanan{
+    width: 47%;
+    height: 50vh;
+}
+.atasss{
+    width: 100%;
+    height: 10vh;
+}
+.te{
+    width: 100%;
+    height: 8vh;
+}
+.bawaha{
+    width: 100%;
+    height: 10vh;
+}
+.lagi{
+    width: 100%;
+    height: 10vh;
+}
+.lainnya{
+    width: 100%;
+    height: 25vh;
+}
+.one{
+    width: 100%;
+    height: 11vh;
+    font-size: 23px;
+}
+.two{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: space-between;
+}
+.kirir{
+    width: 33%;
+    height: 50vh;
+   border-right: 3px solid rgb(140, 65, 65);
+   border-left: 3px solid rgb(140, 65, 65);
+}
+.top{
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.round{
+    width: 23%;
+    height: 8vh;
+    border-radius: 50%;
+}
+.center{
+    width: 100%;
+    height: 7vh;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+}
+.botom{
+    width: 100%;
+    height: 13vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.wht{
+    width: 100%;
+    height: 11vh;
+    display: flex;
+    justify-content: space-between;
+}
+.twa{
+    width: 35%;
+    height: 11vh;
+    display: flex;
+    align-items: end;
+    gap: 25px;
+}
+.memo{
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    justify-content: space-between;
+}
+.kotaks{
+    width: 66%;
+    height: 70vh;
+    background-color: brown;
+}
+.kotak{
+    width: 32%;
+    height: 70vh;
+    
+    
+}
+.to{
+    width: 100%;
+    height: 34vh;
+    background-color: brown;
+}
+.anomemo{
+    width: 100%;
+    height: 34vh;
+    display: flex;
+    justify-content: space-between;
+}
+.erm{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+}
+.bkse{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    justify-content: space-between;
+}
+.left{
+    width: 45%;
+    height: 30vh;
+    display: flex;
+    align-items: center;
+}
+.right{
+    width: 50%;
+    height: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+.some{
+    width: 100%;
+    height: 20vh;
+}
+.e{
+    width: 45%;
+    height: 20vh;
+}
+.myfrien{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    justify-content: space-between;
+}
+.blok{
+    width: 32%;
+    height: 30vh;
+    border-radius: 10px;
+}
+.t{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+}
+.kira{
+    width: 40%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.kina{
+    width: 60%;
+    height: 10vh;
+}
+.bulat{
+    width: 50%;
+    height: 7vh;
+    border-radius: 50%;
+}
+.o{
+    width: 100%;
+    height: 6vh;
+    display: flex;
+    align-items: end;
+}
+.b{
+    width: 100%;
+    height: 4vh;
+    display: flex;
+    align-items: center;
+}
+.fahh{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ket{
+    width: 90%;
+    height: 15vh;
+}
+.m{
+    width: 100%;
+    height: 30vh;
+}
+.of{
+    width: 100%;
+    height: 45vh;
+}
+.footer{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: brown;
+}
+
+/* RESPONSIVE CODE HERE */
+
+@media(max-width:414px){
+    .awal{
+        display: flex;
+    }
+    .kiri{
+        display: none;
+    }
+    .kanan{
+        width: 100%;
+        height: auto;
+    }
+    .bks1{
+        display: flex;
+        flex-wrap: wrap;
+        overflow: scroll;
+    }
+    .kiri1{
+        width: 100%;
+
+    }
+    .kiri1 button{
+        width: 100%;
+    }
+    .kanan1{
+        width: 100%;
+    }
+    .tengah p{
+        font-size: 40px;
+    }
+    .bkss{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .kkiri{
+        width: 100%;
+
+    }
+    .kkanan{
+        width: 100%;
+    }
+    .te h2{
+        font-size: 15px;
+    }
+    .one {
+        display: none;
+    }
+
+    .two{
+        display: flex;
+        flex-wrap: wrap;
+        overflow: scroll;
+    }
+    .kirir{
+        width: 100%;
+    }
+    .memo{
+        display: none;
+    }
+    .anomemo{
+        display: none;
+    }
+    .bkse{
+        display: flex;
+        flex-wrap: wrap;
+        overflow: scroll;
+    }
+    .left{
+        width: 100%;
+
+    }
+    .right{
+        width: 100%;
+    }
+    .myfrien{
+        display: flex;
+        flex-wrap: wrap;
+        overflow: scroll;
+    }
+    .blok{
+        width: 100%;
+    }
+    .another1{
+        height: auto;
+    }
+    .ano{
+        height: auto;
+    }
+}
